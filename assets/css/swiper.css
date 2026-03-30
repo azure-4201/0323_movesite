@@ -1,0 +1,40 @@
+.hero .swiper-button-next,
+.hero .swiper-button-prev {
+  color: #fff;
+}
+.hero .swiper-pagination-bullet {
+  color: #fff;
+  width: 10px;
+  height: 10px;
+}
+.hero .swiper-pagination-bullet-active {
+  background: #fff;
+}
+
+.hero .swiper-pagination > .swiper-pagination-bullets,
+.hero.swiper-pagination-horizontal.swiper-pagination-bullets {
+  .swiper-pagination-bullet {
+    margin: 0 10px;
+  }
+}
+
+/* 미이어 쿼리 */
+@media (max-width: 960px) {
+  .hero .swiper-button-next,
+  .hero .swiper-button-prev {
+    display: none;
+  }
+
+  .hero .swiper-pagination-bullet {
+    background: rgba(255, 255, 255, 0.5);
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero .swiper-pagination > .swiper-pagination-bullets,
+  .hero.swiper-pagination-horizontal.swiper-pagination-bullets {
+    .swiper-pagination-bullet {
+      margin: 0 8px;
+    }
+  }
+}

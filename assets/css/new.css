@@ -1,0 +1,260 @@
+/* new */
+.new {
+  padding: 100px 0;
+}
+.new h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.new_inner {
+  display: flex;
+  gap: 20px;
+}
+.new_left {
+  flex: 1;
+  height: 500px;
+  background: url(../img/new01.jpg) no-repeat center center/cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.new_left .play {
+}
+.new_left .play svg {
+}
+.new_right {
+  width: 400px;
+  height: 500px;
+  background: #f2f2f2;
+  padding: 30px;
+  box-sizing: border-box;
+}
+.new_right .new_title {
+  font-size: 28px;
+  color: #000;
+}
+.new_right .release {
+  font-size: 15px;
+  color: #333;
+}
+.new_right .star {
+  font-size: 18px;
+  margin: 10px 0 20px 0;
+}
+.new_right .star i {
+  color: #38116a;
+}
+.new_right .star strong {
+  padding-left: 5px;
+}
+.new_right .new_summary {
+  font-size: 14px;
+}
+.new_right .new_summary .genre {
+  line-height: 1;
+  padding-bottom: 10px;
+}
+.new_right .new_summary .age {
+  line-height: 1;
+  padding-bottom: 10px;
+}
+.new_right .new_summary .desc {
+  margin: 15px 0;
+  height: 108px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+.ns_bar {
+  position: relative;
+  margin-right: 20px;
+}
+.ns_bar::after {
+  content: "";
+  width: 1px;
+  height: 10px;
+  background: #333;
+  position: absolute;
+  top: 3px;
+  right: -10px;
+}
+.new_right .select {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.new_right .select .s1 {
+  width: 49%;
+}
+.ul_select {
+  width: 100%;
+  height: 36px;
+  color: #fff;
+  background: #000;
+  padding: 0 10px;
+  display: inline-block;
+  border: 0 none;
+  box-sizing: border-box;
+  border-radius: 0 none;
+}
+.new_right .select .s2 {
+  width: 49%;
+}
+.new_right .select .s3 {
+  width: 100%;
+  margin: 2% 0;
+}
+.new_right .btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.new_right .btn a {
+  display: block;
+  width: 49%;
+  padding: 10px 20px 12px 30px;
+  box-sizing: border-box;
+}
+.new_right .btn a:first-child {
+  color: #38116a;
+  background: #fff;
+  border: 1px solid #6f2bc7;
+}
+.new_right .btn a:last-child {
+  color: #fff;
+  background: #38116a;
+  border: 1px solid #6f2bc7;
+}
+.new_right .btn a:first-child:hover {
+  background: #e4cfff;
+}
+.new_right .btn a:last-child:hover {
+  color: #38116a;
+  background: #e4cfff;
+}
+
+/* 미디어 쿼리 */
+@media (max-width: 1290px) {
+  .container {
+    width: 100%;
+  }
+}
+@media (max-width: 1024px) {
+}
+@media (max-width: 960px) {
+  .new {
+    padding: 50px 0;
+  }
+  .new_inner {
+    flex-direction: column;
+    gap: 0;
+  }
+  .new_left {
+    flex: none;
+    width: 100%;
+    height: 400px;
+  }
+  .new_right {
+    width: 100%;
+    padding: 25px;
+  }
+  .new_right .new_summary .genre {
+    padding-bottom: 8px;
+  }
+  .new_right .new_summary .age {
+    padding-bottom: 8px;
+  }
+  .new_right .new_summary .desc {
+    margin: 13px 0;
+  }
+}
+@media (max-width: 768px) {
+  #new {
+    padding: 24px 24px 0 24px;
+    background: #d9d9d9;
+  }
+  #new .row {
+    background: #fff;
+  }
+  .new {
+    padding: 24px 0;
+  }
+  .new h2 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+}
+@media (max-width: 600px) {
+  #new {
+    padding: 16px 16px 0 16px;
+    background: #d9d9d9;
+  }
+  #new .row {
+    padding: 0 16px;
+  }
+  .new {
+    padding: 16px 0;
+  }
+  .new_left {
+    height: 200px;
+  }
+  .new_left .play svg {
+    width: 80px;
+    height: 80px;
+  }
+  .new_right {
+    padding: 15px;
+  }
+  .new_right .new_title {
+    font-size: 22px;
+  }
+  .new_right .star {
+    margin: 8px 0;
+  }
+  .new_right .new_summary .genre {
+    padding-bottom: 5px;
+  }
+  .new_right .new_summary .age {
+    padding-bottom: 5px;
+  }
+  .new_right .new_summary .desc {
+    margin: 15px 0;
+  }
+  .new_right .select .s1 {
+    width: 100%;
+    margin-bottom: 2%;
+  }
+  .new_right .select .s2 {
+    width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  #new {
+    padding: 12px 12px 0 12px;
+    background: #d9d9d9;
+  }
+  #new .row {
+    padding: 0 12px;
+  }
+  .new {
+    padding: 16px 0;
+  }
+  .new h2 {
+    font-size: 18px;
+  }
+  .new_right {
+    height: 490px;
+  }
+  .new_right .new_summary .desc {
+    margin: 20px 0;
+  }
+}
+@media (max-width: 320px) {
+  .new_right {
+    height: 480px;
+  }
+}

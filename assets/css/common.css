@@ -1,0 +1,21 @@
+/* 공통요소 */
+/* skip 메뉴 */
+
+/* 가운데 영역 */
+/* container */
+.container {
+  width: 1280px;
+  margin: 0 auto;
+  /* background: rgba(0, 0, 0, 0.2); */
+  position: relative;
+}
+
+/* row 메뉴 */
+.row {
+  padding: 0 24px;
+}
+
+/* icon */
+.icon {
+  background-image: url(../img/icon.png);
+}

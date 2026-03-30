@@ -1,0 +1,329 @@
+/* movie */
+.movie {
+  /* padding 약어 : p100-0 */
+  padding: 100px 0;
+}
+
+/* movie_title */
+.movie_title {
+  margin-bottom: 60px;
+}
+.movie_title ul {
+  display: flex;
+  width: 848px;
+  background: #fff;
+  margin: 0 auto;
+}
+.movie_title ul li {
+  width: 25%;
+  border: 1px solid #9c9c9c;
+  /* border-right: 0; */
+  margin-left: -1px;
+  text-align: center;
+  /* box-sizing: border-box;
+  margin-left 영향으로
+  박스사이즈 크기의 여백이 생기기 때문에 생략 */
+}
+.movie_title ul li a {
+  display: block;
+  padding: 15px 0;
+  font-size: 18px;
+  color: #9c9c9c;
+  font-weight: 700;
+}
+.movie_title ul li.active a {
+  background: #9c9c9c;
+  color: #fff;
+}
+
+/* movie_chart */
+.movie_chart {
+}
+.movie_chart .swiper-slide {
+  /* margin: 10px; */
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+.poster {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.poster figure {
+}
+.poster figure img {
+  display: block;
+}
+.poster .rank {
+  position: absolute;
+  top: 17px;
+  left: 0;
+
+  width: 50px;
+  height: 50px;
+  background: #38116a;
+  font-size: 30px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.poster .rank strong {
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 1);
+}
+.poster .mx {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+}
+.poster .mx span {
+  display: block;
+  width: 103px;
+  height: 25px;
+}
+.poster .mx span.m {
+  background-position: 0 -35px;
+  margin-bottom: 3px;
+}
+.poster .mx span.b {
+  background-position: 0 -60px;
+}
+.poster_overlay {
+  width: 100%;
+  height: 100%;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #fff;
+
+  opacity: 0;
+  /* transform: translateY(100%); */
+  transition: opacity 0.5s ease-out;
+  /* transform 0.3s ease-out; */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.poster:hover .poster_overlay {
+  /* transform: translateY(0%); */
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.5);
+}
+.summary {
+  width: 100%;
+  padding: 50px 30px 0 30px;
+  box-sizing: border-box;
+
+  text-align: justify;
+  font-size: 14px;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.score {
+  width: 100%;
+  border-top: 1px solid #fff;
+  font-size: 14px;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.score span {
+  font-size: 15px;
+}
+.score strong {
+  font-size: 30px;
+  font-weight: 300;
+  /* padding 약어 : pr20 */
+  padding-right: 20px;
+}
+
+.infor {
+  background: #fff;
+  padding: 10px 15px 15px 15px;
+  border: 1px solid #c2c2c2;
+  border-top: 0;
+  /* box-sizing: border-box; */
+  margin-top: -1px;
+}
+.infor h3 {
+  margin-bottom: 2px;
+  display: flex;
+}
+.infor h3 span {
+  width: 26px;
+  height: 26px;
+  display: inline-block;
+  vertical-align: -5px;
+  margin-right: 8px;
+  margin-bottom: 5px;
+}
+.infor h3 span.all {
+  background-position: -78px -89px;
+}
+.infor h3 span.a12 {
+  background-position: 0px -89px;
+}
+.infor h3 span.a15 {
+  background-position: -26px -89px;
+}
+.infor h3 span.a19 {
+  background-position: -52px -89px;
+}
+.infor h3 strong {
+  flex: 1;
+  height: 26px;
+
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.infor .infor_btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 2%;
+}
+.infor .infor_btn a {
+  display: inline-block;
+  width: 50%;
+  background: #c2c2c2;
+  font-style: 18px;
+  padding: 10px 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+.infor .infor_btn a:hover {
+  color: #fff;
+  background: #38116a;
+}
+
+/* 미디어 쿼리 */
+@media (max-width: 1290px) {
+  .container {
+    width: 100%;
+  }
+}
+@media (max-width: 1024px) {
+}
+@media (max-width: 960px) {
+  .movie_title ul {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  #movie {
+    padding: 24px 24px 0 24px;
+  }
+  #movie .row {
+    background: #fff;
+  }
+  .movie {
+    padding: 24px 0;
+  }
+  .movie .ir_so {
+    position: static;
+    /* position 초기화(reset설정의 position 값을 지움 */
+    width: auto;
+    /* 원상복구 */
+    height: auto;
+    /* 원상복구 */
+    line-height: 1;
+    text-indent: 0;
+    /* 원상복구 */
+    font-size: 24px;
+    font-weight: 600;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #9c9c9c;
+  }
+  .movie_title {
+    margin-bottom: 20px;
+  }
+  .movie_title ul li {
+    width: auto;
+    /* 원상복구 > a(텍스트)가 가지고 있는 가로넓이 만큼 가로길이를 가짐 */
+    border: 0 none;
+  }
+  .movie_title ul li a {
+    font-size: 16px;
+    font-weight: 400;
+    margin-right: 35px;
+    padding: 5px 0;
+    position: relative;
+  }
+  .movie_title ul li.active a {
+    background: none;
+    color: #9c9c9c;
+  }
+  .movie_title ul li.active a::before {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background: #38116a;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+}
+@media (max-width: 600px) {
+  #movie {
+    padding: 16px 16px 0 16px;
+  }
+  #movie .row {
+    padding: 0 16px;
+  }
+  .movie_title ul li a {
+    margin-right: 10px;
+  }
+  /* #movie .container {
+    position: relative;
+  }
+  #movie .container::after {
+    content: "";
+    width: 12px;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+  } */
+}
+@media (max-width: 480px) {
+  #movie {
+    padding: 12px 12px 0 12px;
+  }
+  #movie .row {
+    padding: 0 12px;
+  }
+  .movie .ir_so {
+    font-size: 20px;
+  }
+  .movie_title ul li a {
+    font-size: 12px;
+  }
+  .infor h3 span {
+    vertical-align: -10px;
+    margin-bottom: 5px;
+  }
+  .infor h3 strong {
+    font-size: 18px;
+    font-weight: 600;
+  }
+}
+@media (max-width: 400px) {
+}
+@media (max-width: 320px) {
+}

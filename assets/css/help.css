@@ -1,0 +1,414 @@
+/* help */
+.help {
+  padding: 100px 0;
+  display: flex;
+  gap: 2%;
+}
+.help article {
+  flex: 1;
+}
+.help article > div {
+  border: 1px solid #c6c6c6;
+  height: 350px;
+}
+.help article:last-child > div {
+  border: 0 none;
+}
+.help article h3 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+/* notice */
+.notice {
+  padding: 17px;
+  position: relative;
+}
+.notice > ul {
+  display: flex;
+}
+.notice ul li {
+  text-align: center;
+  margin-left: -1px;
+}
+.notice ul li > a {
+  display: block;
+  width: 80px;
+  padding: 10px 20px;
+  border: 1px solid #c6c6c6;
+  font-size: 15px;
+  color: #444;
+  background: #d9d9d9;
+}
+.notice ul li.active > a {
+  color: #fff;
+  background: #38116a;
+}
+.notice ul li ul {
+  width: 90%;
+  position: absolute;
+  top: 70px;
+  left: 17px;
+  /* box-sizing: border-box; */
+}
+.notice ul li ul li {
+  width: 100%;
+  padding: 17px;
+  text-align: left;
+  border-bottom: 1px solid #c6c6c6;
+  box-sizing: border-box;
+}
+.notice ul li ul li:last-child {
+  border-bottom: 0px none;
+}
+.notice ul li ul li dt .list_bar {
+  margin-right: 20px;
+  position: relative;
+}
+.notice ul li ul li dt .list_bar::after {
+  content: "";
+  width: 1px;
+  height: 10px;
+  background: #444;
+  position: absolute;
+  top: 3px;
+  right: -10px;
+}
+.notice ul li ul li dt em {
+  color: #444;
+}
+.notice ul li ul li dd {
+  color: #444;
+  padding-top: 3px;
+
+  /* 한줄효과 */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.notice ul li ul li dd:hover a {
+  color: #38116a;
+}
+
+/* card */
+.card {
+  padding: 17px;
+}
+.card ul {
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+}
+.card ul li {
+  flex: 1;
+  /* width: 100%; */
+  padding: 14px;
+  border: 1px solid #c6c6c6;
+  /* box-sizing: border-box; */
+}
+.card ul li a {
+  display: flex;
+}
+.card ul li a span {
+}
+.card ul li a span.card_img {
+  /* width: 115px; */
+  flex: 1;
+  margin-right: 5%;
+}
+.card ul li a span.card_desc {
+  display: flex;
+  flex-direction: column;
+  flex: 2.3;
+}
+.card ul li a span.card_desc strong {
+  /* display: block; */
+  font-size: 18px;
+  font-weight: 500;
+  color: #444;
+}
+.card ul li a span.card_desc em {
+  font-size: 14px;
+  color: #444;
+}
+
+/* service */
+.service {
+  /* padding: 17px; */
+}
+.service ul {
+  /* height: 350px; */
+  display: flex;
+  flex-wrap: wrap;
+}
+.service ul li {
+  width: 50%;
+  height: 193px;
+  /* padding: 17px; */
+  text-align: center;
+  border: 1px solid #c6c6c6;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.service ul li:nth-child(1) {
+  border-right: 0 none;
+  border-bottom: 0 none;
+}
+.service ul li:nth-child(2) {
+  border-bottom: 0 none;
+}
+.service ul li:nth-child(3) {
+  border-right: 0 none;
+}
+.service ul li a {
+  display: block;
+  width: 100%;
+}
+.service ul li a span {
+}
+.service ul li a span img {
+  width: 82px;
+}
+.service ul li a strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+}
+.service ul li a:hover {
+  color: #38116a;
+}
+
+/* 미디어 쿼리 */
+@media (max-width: 1290px) {
+  .container {
+    width: 100%;
+  }
+}
+@media (max-width: 1100px) {
+  .card ul li a span.card_img {
+    flex: 1;
+  }
+  .card ul li a span.card_desc {
+    flex: 2.3;
+  }
+  .card ul li a span.card_desc strong {
+    font-size: 14px;
+  }
+}
+@media (max-width: 1024px) {
+  .help {
+    flex-wrap: wrap;
+  }
+  .help article {
+    flex: none;
+  }
+  .help_box1 {
+    width: 49%;
+  }
+  .help_box2 {
+    width: 49%;
+  }
+  .help_box3 {
+    width: 100%;
+  }
+  .help article:last-child > div {
+    border: 1px solid #c6c6c6;
+    height: 193px;
+    margin-top: 20px;
+  }
+  .service ul li {
+    width: 25%;
+    border: 0 none;
+  }
+  .help article.help_box3 h3 {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .help {
+    padding: 50px 0;
+  }
+}
+@media (max-width: 768px) {
+  #help {
+    padding: 24px 24px 0 24px;
+    background: #d9d9d9;
+  }
+  #help .row {
+    background: #fff;
+    padding: 0;
+  }
+  .help {
+    padding: 0 0 24px 0;
+    background: #d9d9d9;
+  }
+  .help article h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .help_box1 {
+    width: 100%;
+    margin-bottom: 24px;
+    background-color: #fff;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  .help_box2 {
+    width: 100%;
+    background-color: #fff;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  /* .help article:nth-child(2) > div {
+    height: 455px;
+  } */
+  .card ul li a span.card_img {
+    flex: 1;
+  }
+  .card ul li a span.card_desc {
+    flex: 4;
+  }
+  .help_box3 {
+    width: 100%;
+    margin-top: 24px;
+    background-color: #fff;
+    padding: 24px 0;
+    box-sizing: border-box;
+  }
+  .help article:last-child > div {
+    border: 0 none;
+    height: 133px;
+    margin-top: 0;
+  }
+  .service ul li {
+    height: 133px;
+  }
+  .service ul li a strong {
+    font-size: 16px;
+  }
+}
+@media (max-width: 600px) {
+  #help {
+    padding: 0px 16px 0 16px;
+    background: #d9d9d9;
+  }
+  #help .row {
+    /* padding: 0 16px; */
+  }
+  .help {
+    padding: 16px 0 23px 0;
+  }
+  .help article.help_box2 > div {
+    height: 350px;
+  }
+  .help article:last-child > div {
+    height: 230px;
+  }
+  .service ul li {
+    width: 50%;
+    height: 120px;
+  }
+  .service ul li a span img {
+    width: 60px;
+  }
+  .help_box1 {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .help_box2 {
+    padding: 16px;
+  }
+  .help_box3 {
+    padding: 16px 0;
+    margin-top: 16px;
+  }
+  .card ul li a span.card_img {
+    flex: 1;
+  }
+  .card ul li a span.card_desc {
+    flex: 3;
+  }
+}
+@media (max-width: 480px) {
+  #help {
+    padding: 0px 12px 0 12px;
+    background: #d9d9d9;
+  }
+  #help .row {
+    padding: 0;
+    /* padding: 0 12px;
+    background: #d9d9d9; */
+  }
+  .help {
+    padding: 16px 0;
+  }
+  .help article h3 {
+    font-size: 18px;
+  }
+  .help article.help_box2 > div {
+    height: 355px;
+  }
+  .card ul li {
+    padding: 9px 14px;
+  }
+  .card ul li a span.desc strong {
+    font-size: 16px;
+  }
+  .card ul li a span.card_img {
+    flex: 2;
+  }
+  .card ul li a span.card_desc {
+    flex: 3;
+  }
+  .help_box1 {
+    margin-bottom: 0px;
+  }
+  .help_box2 {
+    margin-bottom: 0px;
+    margin-top: 16px;
+  }
+  .help_box3 {
+    margin-bottom: 0px;
+  }
+}
+@media (max-width: 370px) {
+  .card ul li a span.card_img {
+    flex: 0.9;
+  }
+  .card ul li a span.card_desc {
+    flex: 2.5;
+  }
+  .card ul li a span.card_desc strong {
+    font-size: 16px;
+  }
+  .card ul li a span.card_desc em {
+    font-size: 14px;
+  }
+}
+@media (max-width: 320px) {
+  .notice ul li > a {
+    padding: 10px;
+  }
+  .help article.help_box2 > div {
+    height: 635px;
+  }
+  .card ul li {
+    padding: 15px 14px;
+  }
+  .card ul li a {
+    flex-direction: column;
+  }
+  .card ul li a span.card_img {
+    flex: 1;
+  }
+  .card ul li a span.card_desc {
+    flex: 1;
+  }
+}

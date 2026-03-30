@@ -1,0 +1,1829 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content=" azure " />
+    <meta name="description" content=" 영화예매사이트 제작 모방하여 공부중 " />
+    <meta
+      name="keywords"
+      content="영화예매사이트, 메가박스, CGV, 롯데시네마, 영화예매, 영화, 예매, 반응형사이트, 클론코딩 "
+    />
+    <title>move_site</title>
+    <!-- 순서 중요! -->
+    <!-- icon fontawesome -->
+    <script src="https://kit.fontawesome.com/fb27592f06.js" crossorigin="anonymous"></script>
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper.css" />
+
+    <!-- 공통css -->
+    <link rel="stylesheet" href="assets/css/font.css" />
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/common.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+
+    <!-- 개별 css -->
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/banner.css" />
+    <link rel="stylesheet" href="assets/css/movie.css" />
+    <link rel="stylesheet" href="assets/css/event.css" />
+    <link rel="stylesheet" href="assets/css/opening.css" />
+    <link rel="stylesheet" href="assets/css/new.css" />
+    <link rel="stylesheet" href="assets/css/help.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <nav id="mNav">
+      <a href="#" class="ham"><i class="fa-solid fa-bars"></i></a>
+      <ul>
+        <li><a href="#">영화</a></li>
+        <li><a href="#">큐레이터</a></li>
+        <li><a href="#">영화관</a></li>
+        <li><a href="#">특별관</a></li>
+        <li><a href="#">스토어</a></li>
+        <li><a href="#">이벤트</a></li>
+        <li><a href="#">로그인</a></li>
+      </ul>
+    </nav>
+    <!-- //mobile menu -->
+
+    <header id="header">
+      <div class="container">
+        <div class="row">
+          <div class="header">
+            <h1>
+              <a href="index.html">
+                <em><img src="assets/img/logo.png" alt="메인로고" /></em>
+                <strong><img src="assets/img/logo-sub.png" alt="서브로고" /></strong>
+              </a>
+            </h1>
+            <nav class="nav">
+              <ul>
+                <li><a href="#">영화</a></li>
+                <li><a href="#">큐레이터</a></li>
+                <li><a href="#">영화관</a></li>
+                <li><a href="#">특별관</a></li>
+                <li><a href="#">스토어</a></li>
+                <li><a href="#">이벤트</a></li>
+                <li><a href="#">로그인</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- //header -->
+
+    <section id="banner">
+      <h2 class="ir_so">최신 영화 소식</h2>
+      <div class="container">
+        <div class="row">
+          <div class="banner_menu">
+            <div class="bm_left">
+              <ul>
+                <li class="total">
+                  <a href="#"><i class="fa-solid fa-bars"></i>전체메뉴</a>
+                </li>
+                <li class="line"><a href="#">필름 소사이어티</a></li>
+                <li><a href="#">클래식 소사이어티</a></li>
+              </ul>
+            </div>
+            <div class="bm_right">
+              <ul>
+                <li class="line"><a href="#">고객센터</a></li>
+                <li class="line"><a href="#">멤버십</a></li>
+                <li><a href="#">VIP</a></li>
+              </ul>
+              <ul>
+                <li class="white"><a href="#">상영시간표</a></li>
+                <li class="purple"><a href="#">빠른 예매</a></li>
+              </ul>
+            </div>
+          </div>
+          <!-- //banner_menu -->
+        </div>
+      </div>
+      <div class="slider">
+        <!-- Swiper -->
+        <div class="swiper hero">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide ss1">
+              <div class="container">
+                <div class="row">
+                  <h2>토르<em>The Dark World</em></h2>
+                  <p>토르 실사영화 시리즈2</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss2">
+              <div class="container">
+                <div class="row">
+                  <h2>아이언맨<em>Demon in a Bottle</em></h2>
+                  <p>아이언맨 실사영화 시리즈</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss3">
+              <div class="container">
+                <div class="row">
+                  <h2>캡틴 아메리카<em>Brave New World</em></h2>
+                  <p>캡틴 아메리카 실사영화 시리즈4</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss4">
+              <div class="container">
+                <div class="row">
+                  <h2>팔콘과 윈터 솔져<em>Avengers Endgame</em></h2>
+                  <p>마블 시네마틱 유니버스 페이즈 4-2</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss5">
+              <div class="container">
+                <div class="row">
+                  <h2>로키<em>Glorious Purpose</em></h2>
+                  <p>Loki Season 2 - Final episode</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss6">
+              <div class="container">
+                <div class="row">
+                  <h2>캡틴 아메리카<em>Civil War</em></h2>
+                  <p>캡틴 아메리카 실사영화 시리즈3</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss7">
+              <div class="container">
+                <div class="row">
+                  <h2>어벤져스<em>Endgame</em></h2>
+                  <p>어벤져스 실사영화 시리즈4</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide ss8">
+              <div class="container">
+                <div class="row">
+                  <h2>울트론<em>Age of Ultron</em></h2>
+                  <p>마블 시네마틱 유니버스 페이즈 2-5</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+      <!-- //slider -->
+    </section>
+    <!-- //banner -->
+
+    <section id="movie">
+      <div class="container">
+        <div class="row">
+          <div class="movie">
+            <h2 class="ir_so">영화예매</h2>
+            <div class="movie_title">
+              <ul>
+                <li class="active"><a href="#">박스오피스</a></li>
+                <li><a href="#">상영예정작</a></li>
+                <li><a href="#">필름소사이어티</a></li>
+                <li><a href="#">MEGA ONLY</a></li>
+              </ul>
+            </div>
+            <div class="movie_chart">
+              <div class="chart_cont1">
+                <div class="swiper slider2">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster01.jpg" alt="포스터1" />
+                        </figure>
+                        <div class="rank"><strong>1</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            월드 와이드 흥행 불멸의 1위 아바타 시리즈의 세 번째 이야기! 판도라를 위협하는 재의 부족, 더
+                            이상 인간만이 적이 아니다! 12월, 모두의 운명을 뒤흔들 거대한 전투가 시작된다! 인간들과의
+                            전쟁으로 첫째 아들 ‘네테이얌’을 잃은 후, ‘제이크’와 ‘네이티리’는 깊은 슬픔에 빠진다. 상실에
+                            빠진 이들 앞에 '바랑'이 이끄는 재의 부족이 등장하면서, 판도라는 더욱 큰 위험에 빠지게 되고,
+                            ‘설리’ 가족은 선택의 기로에 서게 되는데… 역대급 스케일과 액션, 오직 아바타 만이 선사할
+                            압도적 시네마틱 경험을 반드시 극장에서 확인하라!
+                          </div>
+                          <div class="score"><span>관람평</span><strong>9.6</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a12 ir_pm">12세관람가</span><strong>아바타</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster02.jpg" alt="포스터2" />
+                        </figure>
+                        <div class="rank"><strong>2</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            “나는 이제 어디로 갑니까…” 계유정난이 조선을 뒤흔들고 어린 왕 이홍위는 왕위에서 쫓겨나
+                            유배길에 오른다. “무슨 수를 쓰더라도 그 대감을 우리 광천골로 오게 해야지” 한편, 강원도 영월
+                            산골 마을 광천골의 촌장 엄흥도는 먹고 살기 힘든 마을 사람들을 위해 청령포를 유배지로 만들기
+                            위해 노력한다. 그러나 촌장이 부푼 꿈으로 맞이한 이는 왕위에서 쫓겨난 이홍위였다. 유배지를
+                            지키는 보수주인으로서 그의 모든 일상을 감시해야만 하는 촌장은 삶의 의지를 잃어버린 이홍위가
+                            점점 신경 쓰이는데… 1457년 청령포, 역사가 지우려 했던 이야기 왕과 사는 남자
+                          </div>
+                          <div class="score"><span>관람평</span><strong>9.4</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a12 ir_pm">12세관람가</span><strong>왕과 사는 남자</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster03.jpg" alt="포스터3" />
+                        </figure>
+                        <div class="rank"><strong>3</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            한반도의 1903년 원산과 1907년 평양, 미국 LA 아주사 거리, 영국 웨일즈 탄광, 인도 국경의
+                            카시랜드와 펀잡에서 120년 전, 20세기를 뒤흔든 세계적 부흥은 그렇게 시작되었다. 영화
+                            〈부흥〉은 이 역사의 흐름을 따라 2년 7개월 동안 5개 대륙 70개 도시를 기록한 초대형
+                            다큐멘터리다. 카메라는 과거의 부흥을 넘어서 21세기 지금 이 순간 벌어지고 있는 살아 있는
+                            부흥의 현장을 직접 포착한다. 네팔의 산지에서, 북한의 지하교회에서, 브라질의 거리에서, 인도
+                            델리의 시장 한복판에서… 예수 그리스도는 지금도 살아계시고, 부흥은 멈추지 않았다. 그리고
+                            하나님은 오늘도 한 사람을 찾고 계신다. ONE SOUL. 부흥을 일으킬 단 한 사람. 바로 당신이다.
+                          </div>
+                          <div class="score"><span>관람평</span><strong>9.4</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon all ir_pm">전체관람가</span><strong>부흥</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster04.jpg" alt="포스터4" />
+                        </figure>
+                        <div class="rank"><strong>4</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            동남아에서 벌어진 국제 범죄를 추적하던 국정원 블랙 요원, 조 과장(조인성)은 자신의 휴민트
+                            작전에서 희생된 정보원이 남긴 단서를 쫓아 블라디보스토크로 향한다. 그곳에서 북한 식당 종업원
+                            채선화(신세경)와 접촉한 조 과장은 새로운 휴민트 작전의 정보원으로 그녀를 선택한다. 한편,
+                            국경 지역에서 발생한 실종 사건을 조사하기 위해 블라디보스토크로 파견된 보위성 조장
+                            박건(박정민)은 해당 사건의 배후에 북한 총영사 황치성(박해준)이 연루되어 있음을 알게 된다.
+                            서로 다른 목적으로 블라디보스토크에서 충돌하게 된 사람들. 짙어지는 의심과 불확실한 진실,
+                            각자의 선택은 돌이킬 수 없는 길을 향하는데...
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.6</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>휴민트</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster05.jpg" alt="포스터5" />
+                        </figure>
+                        <div class="rank"><strong>5</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            일곱 개의 빛이 하나로 모일 때, 비로소 어둠의 군주가 다시 깨어난다! 10년 후, 20살이 된 하리는
+                            대학생활에 적응하느라 알바하느라 바쁜 시간을 보낸다. 예전과는 달라진 상황에 서운해 하던
+                            신비는 결국 하리와 크게 다투게 된다. 그런 신비 앞에 나타난 '귀신헌터' 채널의 안 PD가 신비를
+                            스타로 만들어 주겠다고 유혹하고, 예상치 못한 반응과 함께 신비는 하루아침에 유명 스타가 된다.
+                            신비가 세상에 모습을 드러내자 숨어살던 전 세계의 도깨비들이 하나 둘 세상 밖으로 나오고,
+                            도깨비들은 광화문에 모여 '세계 도깨비 축제'를 연다. 화려한 축제를 즐기던 그 순간, 오랜 시간
+                            잠들어 있던 어둠의 군주 '지하국대적'이 부활하고, 모두가 위험에 빠지고 마는데..! 과연 하리는
+                            신비와의 우정을 되찾고, 세상을 구할 수 있을까?!
+                          </div>
+                          <div class="score"><span>관람평</span><strong>9.5</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon all ir_pm">전체관람가</span><strong>신비아파트 한번 더, 소환</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster06.jpg" alt="포스터6" />
+                        </figure>
+                        <div class="rank"><strong>6</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            ‘어느 날 갑자기 숫자가 보이기 시작했다’ 엄마가 해준 밥을 먹을 때마다 눈앞에 알 수 없는
+                            숫자가 보이기 시작한 '하민'(최우식). 숫자는 엄마의 음식을 먹을수록 하나씩 줄어들고 그 숫자가
+                            0이 되면 엄마 ‘은실’(장혜진)이 죽는다는 사실을 알게 된 후 하민의 평범했던 일상이 한순간에
+                            뒤집힌다. 엄마를 지키기 위해 하민은 온갖 핑계를 대며 집밥을 피하기 시작하는데… 당신이 엄마의
+                            집밥을 먹을 수 있는 횟수는 앞으로 얼마나 남았습니까?
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.0</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a12 ir_pm">12세관람가</span><strong>넘버원</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster07.jpg" alt="포스터7" />
+                        </figure>
+                        <div class="rank"><strong>7</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            태곳적부터 존재한 대자연의 신과 인간이 공존하는 세상. 숲과 산을 짓밟아 터전을 넓히려는
+                            인간의 야욕에 분노해 재앙신으로 변한 멧돼지신에게 맞서 에미시족의 후계자 ‘아시타카’는 죽음의
+                            저주를 입는다. 저주의 근원을 찾아 떠난 ‘아시타카’ 앞에 자연의 편에 선 ‘산’을 만나게 되고,
+                            인간과 자연 사이 공존의 길을 찾고자 하는 ‘아시타카’와 강력한 무기를 앞세워 자연을 정복하려는
+                            타타라 마을의 지도자 ‘에보시’까지 갈등에 이르고, 파괴와 공존, 문명과 생명 사이 피할 수 없는
+                            선택의 순간에 다다르는데…! 인간은 자연과 함께 살아갈 수 있을까?!
+                          </div>
+                          <div class="score"><span>관람평</span><strong>9.4</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon all ir_pm">전체관람가</span><strong>모노노케 히메</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster08.jpg" alt="포스터8" />
+                        </figure>
+                        <div class="rank"><strong>8</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            2029년, 판사, 배심원, 사형 집행인까지 모두 AI로 대체되었다. 무력한 사법 시스템에 환멸을 느낀
+                            형사 ‘레이븐’(크리스 프랫)은 오직 데이터로만 범죄를 판단하는 AI 사법 시스템 ‘머시’를
+                            설계하고 결국 현실화시킨다. 그랬던 그가 아내 살해 혐의로 AI 판사 ‘매독스’(레베카 퍼거슨)의
+                            법정 의자에 묶인 채 눈을 뜨게 되고, 90분 내에 무죄를 입증하지 못하면 사형이 집행되는
+                            절체절명의 상황에 몰린다. 초 단위로 줄어드는 시간 속 ‘레이븐’은 CCTV, 개인SNS, 통신기록,
+                            위치정보, 생체 데이터까지 뒤지지만 모든 흔적은 오히려 그의 유죄 지수를 더욱 높여만 간다.
+                            사형까지 단 90분! AI의 판결을 부수고 무죄를 증명하라!
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.3</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>노머시 90분</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="swiper-pagination"></div> -->
+                </div>
+              </div>
+              <div class="chart_cont2">
+                <div class="swiper slider2">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster09.jpg" alt="상영예정포스터1" />
+                        </figure>
+                        <div class="rank"><strong>1</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.01<br />“나에게 가사를 써줄래?” 유난히 눈에 띄지 않는 소년 ‘하루토’와
+                            유난히 빛나는 소녀 ‘아야네’. 글을 읽고 쓰는 데 어려움이 있는 소녀를 대신해 소년은 시를 쓰고,
+                            그 시는 노래가 되어 소녀의 목소리로 세상에 울려 퍼진다. 둘만의 비밀, 오직 둘만의 언어.
+                            말보다 음악이 먼저 닿은 순간, 설렘으로 시작되는 가장 찬란한 청춘 로맨스!
+                          </div>
+                          <div class="score"><span>예매율</span><strong>10.9%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon a12 ir_pm">12세관람가</span><strong>네가 마지막으로 남긴 노래</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster10.jpg" alt="상영예정포스터2" />
+                        </figure>
+                        <div class="rank"><strong>2</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.01<br />23년 만에 공개되는 완전판, 275분 동안 펼쳐지는 완벽한 복수의 향연!
+                            최고의 암살자였던 키도는 빌과 그의 조직인 데들리 바이퍼스로 인해, 끔찍한 피의 결혼식을 겪게
+                            된다. 그리고 4년 후, 이제 그녀에게 남은 것은 자비 없는 복수뿐. 빌을 죽여라!
+                          </div>
+                          <div class="score"><span>예매율</span><strong>6.4%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon a19 ir_pm">19세관람가</span><strong>킬 빌:더 홀 블러디 어페어</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster11.jpg" alt="상영예정포스터3" />
+                        </figure>
+                        <div class="rank"><strong>3</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.01<br />눈앞에서 아버지를 잃고 가부키 명문가 하나이 한지로(와타나베 켄)에게
+                            맡겨진 소년 키쿠오(쿠로카와 소야). 운명이 결정짓는 세계에 이방인으로 뛰어든 키쿠오(요시자와
+                            료)는 명문가의 아들 슌스케(요코하마 류세이)와 부딪히며 라이벌로 성장하게 된다. 서로의 길을
+                            시험하는 치열한 경쟁에 놓인 두 사람. 세상에 단 하나뿐인 이름 국보를 향해 달리기 시작하는데…
+                            최고를 향한 열망, 서로를 뛰어넘어야 한다.
+                          </div>
+                          <div class="score"><span>예매율</span><strong>1%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>국보</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster12.jpg" alt="상영예정포스터4" />
+                        </figure>
+                        <div class="rank"><strong>4</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.01<br />하나의 살인사건, 세 명의 용의자, 충격적인 범인의 정체! 무더운
+                            여름의 도쿄, 평범한 부부가 무참히 살해된다. 피로 쓰여진 “분노”라는 글자만이 현장에 남은
+                            유일한 단서. 그리고 1년 후, 연고를 알 수 없는 세 명의 남자가 나타난다. 치바의 항구에서
+                            일하는 요헤이(와타나베 켄)는 3개월 전 돌연 가출해 유흥업소에서 일하던 딸 아이코(미야자키
+                            아오이)를 데리고 집으로 돌아온다. 아이코는 2개월 전부터 항구에서 일하기 시작한
+                            타시로(마치야만 켄이치)와 만나 사랑에 빠지지만, 요헤이는 타시로의 과거를 의심한다.
+                            클럽파티를 즐기는 도쿄의 샐러리맨 유마(츠마부키 사토시)는 신주쿠에서 만난 나오토(아야노
+                            고)와 하룻밤을 보내고 동거를 시작한다. 사랑의 감정이 깊어져 가지만, 유마는 자신의 이야기를
+                            하지 않는 나오토의 행동에 의심을 품게 된다. 오키나와로 이사 온 고등학생 이즈미(히로세
+                            스즈)는 새로 사귄 친구인 타츠야(사쿠모토 타카라)와 무인도를 구경하던 중 배낭여행을 하던
+                            타나카(모리야마 미라이)를 만나게 된다. 친절하고 상냥한 타나카와 친구가 되는 두 사람. 하지만
+                            그의 정체를 아는 사람은 아무도 없다. 그리고 범인을 쫓고 있던 경찰은 새로운 수배 사진을
+                            공개하는데… 내가 사랑하는 당신… 살인자인가요?
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0.2%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a19 ir_pm">19세관람가</span><strong>분노</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster13.jpg" alt="상영예정포스터5" />
+                        </figure>
+                        <div class="rank"><strong>5</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.01<br />전자음악의 선구자이자 영화음악 거장, 환경과 평화를 외치는 운동가로
+                            활약해온 전방위의 아티스트 류이치 사카모토 2020년 12월, 그는 자신의 시간이 얼마 남지
+                            않았다는 것을 알게 되고 일상을 기록하기 시작한다 마지막까지 음악으로 살아있던 류이치
+                            사카모토의 모든 순간
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon all ir_pm">전체관람가</span><strong>류이치 사카모토:다이어리</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster14.jpg" alt="상영예정포스터6" />
+                        </figure>
+                        <div class="rank"><strong>6</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.02<br />스페인 여성 ‘이네스’는 인도 여행 중 100년 전 최초의 페미니즘 SF
+                            소설 '술타나의 꿈'을 읽고, 여성이 세상을 이끄는 유토피아 ‘레이디랜드’에 매료된다. 소설 속
+                            세계를 따라가듯, 이네스는 인도 전역을 여행하며 점차 자신의 삶과 현실을 새롭게 바라보기
+                            시작한다.
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>두 검사</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster15.jpg" alt="상영예정포스터7" />
+                        </figure>
+                        <div class="rank"><strong>7</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.02<br />2025년 초여름, 일본을 열광시킨 오피셜히게단디즘의 첫 스타디움 투어
+                            25만 명이 함께 느꼈던 환희와 전율이 스크린에서 되살아난다! 후지하라 사토시, 오자사 다이스케,
+                            나라자키 마코토, 마츠우라 마사키 네 사람이 만들어내는 압도적인 밴드 사운드와 감정을 파고드는
+                            음악은 스타디움을 가득 채웠던 그날의 열기와 울림을 생생하게 불러온다. 데뷔 10주년을 맞이한
+                            네 사람의 지난 여정과 음악을 향한 진심, 그리고 팬들과 이어져 온 시간들이 비로소 하나의
+                            이야기로 완성되는 기록
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a12 ir_pm">12세관람가</span><strong>술타나의 꿈</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster16.jpg" alt="상영예정포스터8" />
+                        </figure>
+                        <div class="rank"><strong>8</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.02<br />촌구석으로 좌천된 형사 '재혁'에게 찾아온 인생 마지막 기회! 두 명의
+                            용의자가 얽힌 살인사건의 진범을 잡기 위해 신입형사 '중호'와 서울로 끝장수사를 떠나면서
+                            벌어지는 이야기
+                          </div>
+                          <div class="score"><span>예매율</span><strong>6.7%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>끝장수사</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="swiper-pagination"></div> -->
+                </div>
+              </div>
+              <div class="chart_cont3">
+                <div class="swiper slider2">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster17.jpg" alt="필름포스터1" />
+                        </figure>
+                        <div class="rank"><strong>1</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2024.12.11<br />더 나은 당신을 꿈꿔본 적 있는가? 한때 아카데미상을 수상하고 명예의
+                            거리까지 입성한 대스타였지만, 지금은 TV 에어로빅 쇼 진행자로 전락한 엘리자베스(데미 무어).
+                            50살이 되던 날, 프로듀서 하비(데니스 퀘이드)에게서 “어리고 섹시하지 않다”는 이유로 해고를
+                            당한다. 돌아가던 길에 차 사고로 병원에 실려간 엘리자베스는 매력적인 남성 간호사로부터
+                            ‘서브스턴스’라는 약물을 권유 받는다. 한 번의 주사로 “젊고 아름답고 완벽한” 수(마가렛 퀄리)가
+                            탄생하는데... 단 한 가지 규칙, 당신에게 주어진 시간을 지킬 것. 각각 7일간의 완벽한 밸런스를
+                            유지한다면 무엇이 잘못되겠는가? ‘기억하라, 당신은 하나다!’
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.6</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a19 ir_pm">19세관람가</span><strong>서브스턴스</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster18.jpg" alt="필름포스터2" />
+                        </figure>
+                        <div class="rank"><strong>2</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.02.18<br />오래전 집을 떠났던 영화감독 구스타브가 배우가 된 딸 노라에게 “너를
+                            위해 쓴 각본”이라며 신작의 주연 자리를 제안하러 돌아온다. 동생과 달리 아버지가 편하지 않은
+                            노라는 제안을 거절하고 그 역할은 할리우드 스타에게 돌아간다. 해지지도 않고, 헤어질 수도 없는
+                            관계 속에서, 한 편의 영화와 함께 두 자매와 아버지는 이해할 수 없었던 자신과 서로를 마주한다.
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.5</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>센티멘탈 밸류</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster19.jpg" alt="필름포스터3" />
+                        </figure>
+                        <div class="rank"><strong>3</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.03.25<br />규칙보다 아이들의 ‘다름’을 먼저 보는 ‘별난 선생님’ 희주가 새로
+                            부임한다. 반장도 사물함도 돌아가며 맡고, 휴대폰도 자율에 맡기자는 그의 파격 제안에 교실은
+                            금세 한결 자유롭고 생기 있게 바뀐다. 하지만 그런 변화가 모두 반가운 것만은 아니다. 동료
+                            교사들은 불안해하고, 뭐든 반듯해야 하는 우등생 경희는 고개를 갸웃한다. 한편, 엄마와 단둘이
+                            사는 열여덟 순정은 집도 학교도 답답한 영락없는 사춘기 소녀. 졸업 후 아프리카로 떠나겠다는
+                            엉뚱하지만 진지한 꿈을 품고 스와힐리어를 공부하며 차곡차곡 ‘탈출 계획’을 세우는 중이다. 그런
+                            순정에게 자꾸만 다가오는 존재, 바로 오지랖 넓은 담임 희주. 그 관심이 귀찮기만 하다. 자유를
+                            믿는 선생님, 벗어나고 싶은 학생, 흔들리면 안 된다고 믿는 우등생. 서로 다른 세 사람은 한 교실
+                            안에서 부딪히며 조금씩 서로를 이해하기 시작한다. 그리고 그 만남은, 그들의 열여덟을 조금 다른
+                            방향으로 이끈다.
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.4</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a12 ir_pm">12세관람가</span><strong>열여덟 청춘</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster20.jpg" alt="필름포스터4" />
+                        </figure>
+                        <div class="rank"><strong>4</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.03.04<br />나라의 운명이 걸린 국민투표로 소란한 1946년 이탈리아 과거에 없던
+                            투표권이 생겼지만 여전히 발언권은 없는 산투치 가문의 며느리 델리아는 오늘도 딸 마르첼라의
+                            결혼식 준비에 한창이다 그러던 어느 날 델리아 앞으로 의문의 편지가 도착하고 델리아는 난생처음
+                            비밀스러운 계획을 세우는데…
+                          </div>
+                          <div class="score"><span>관람평</span><strong>9.0</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon a12 ir_pm">12세관람가</span><strong>우리에게는 아직 내일이 있다</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster21.jpg" alt="필름포스터5" />
+                        </figure>
+                        <div class="rank"><strong>5</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.15<br />
+                            2024년 1월 29일, 가자지구에 대피 명령이 떨어진 날 6살 소녀로부터 1통의 신고가 접수된다
+                            “나한테 총을 쏘고 있어요, 제발 데리러 와 주세요” 적신월사는 구조대와 단 8분 거리에 있는
+                            ‘힌드’를 구하기 위해 조정 절차를 이어가지만 구조 작전은 무려 5시간 동안 이어지는데…
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0.1%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>힌드의 목소리</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster22.jpg" alt="필름포스터6" />
+                        </figure>
+                        <div class="rank"><strong>6</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2025.12.31<br />대북제재로 돈줄이 막힌 북한. 국제사회의 2억 달러 지원을 얻기 위한
+                            마지막 방법은 단 하나! 보위부는 당의 명령을 받고, 북한 최초의 가짜 찬양단을 만드는 임무를
+                            맡는다.
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.8</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>신의 악단</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster23.jpg" alt="필름포스터7" />
+                        </figure>
+                        <div class="rank"><strong>7</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.01.21<br />광활한 사막 한가운데에서 펼쳐지는 레이브 파티 그곳에서 루이스는
+                            아들 에스테반과 함께 실종된 딸을 찾아 헤맨다 하지만 곧 그 길은 신의 심판대로 이어지는데...
+                            전례 없는 충격의 논쟁작 이 영화를 감당할 수 있는가
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.2</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>시라트</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster24.jpg" alt="필름포스터8" />
+                        </figure>
+                        <div class="rank"><strong>8</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.03.25<br />"열여덟 토톤의 엉뚱한 콩테 치즈 도전기" 평범한 열여덟 살 시골 소년
+                            토톤은 친구들과 파티를 즐기며 하루하루를 보낸다. 하지만 아버지가 갑작스러운 교통사고로
+                            세상을 떠나면서 그의 삶은 완전히 뒤바뀐다. 일곱 살 여동생을 혼자 돌봐야 하고, 스스로 생계를
+                            책임져야 하는 토톤. 그가 선택한 방법은 단 하나, 치즈 경연 대회에 출품할 이 지역 최고의 콩테
+                            치즈를 만드는 것!
+                          </div>
+                          <div class="score"><span>관람평</span><strong>8.0</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a19 ir_pm">19세관람가</span><strong>사랑, 우유, 그리고 치즈</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">상세보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="swiper-pagination"></div> -->
+                </div>
+              </div>
+              <div class="chart_cont4">
+                <div class="swiper slider2">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster25.jpg" alt="포스터1" />
+                        </figure>
+                        <div class="rank"><strong>1</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.02<br />2025년 초여름, 일본을 열광시킨 오피셜히게단디즘의 첫 스타디움 투어
+                            25만 명이 함께 느꼈던 환희와 전율이 스크린에서 되살아난다! 후지하라 사토시, 오자사 다이스케,
+                            나라자키 마코토, 마츠우라 마사키 네 사람이 만들어내는 압도적인 밴드 사운드와 감정을 파고드는
+                            음악은 스타디움을 가득 채웠던 그날의 열기와 울림을 생생하게 불러온다. 데뷔 10주년을 맞이한
+                            네 사람의 지난 여정과 음악을 향한 진심, 그리고 팬들과 이어져 온 시간들이 비로소 하나의
+                            이야기로 완성되는 기록
+                          </div>
+                          <div class="score"><span>예매율</span><strong>9.9%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon all ir_pm">전체관람가</span
+                          ><strong>오피셜히게단디즘 라이브 앳 스타디움 2025</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster26.jpg" alt="포스터2" />
+                        </figure>
+                        <div class="rank"><strong>2</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.03<br />농구선수 출신 공익근무요원 ‘양현’은 해체 위기에 놓인 부산중앙고
+                            농구부의 신임 코치로 발탁된다. 하지만 전국대회에서의 첫 경기 상대는 고교농구 최강자 용산고.
+                            팀워크가 무너진 중앙고는 몰수패라는 치욕의 결과를 낳고 학교는 농구부 해체까지 논의하지만,
+                            ‘양현’은 MVP까지 올랐던 고교 시절을 떠올리며 다시 선수들을 모은다. 주목받던 천재 선수였지만
+                            슬럼프에 빠진 가드 ‘기범’ 부상으로 꿈을 접은 올라운더 스몰 포워드 ‘규혁’ 점프력만 좋은
+                            축구선수 출신의 괴력 센터 ‘순규’ 길거리 농구만 해온 파워 포워드 ‘강호’ 농구 경력 7년 차지만
+                            만년 벤치 식스맨 ‘재윤’ 농구 열정만 만렙인 자칭 마이클 조던 ‘진욱’까지 아무도 주목하지 않은
+                            최약체 팀이었지만 신임 코치와 6명의 선수가 2012년 전국 고교농구대회에서 써 내려간 8일간의
+                            기적 모두가 불가능이라 말할 때, 우리는 ‘리바운드’라는 또 다른 기회를 잡는다.
+                          </div>
+                          <div class="score"><span>예매율</span><strong>3.0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a12 ir_pm">12세관람가</span><strong>리바운드</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster27.jpg" alt="포스터3" />
+                        </figure>
+                        <div class="rank"><strong>3</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.08<br />기이한 소문이 끊이지 않는 저수지 살목지의 로드뷰 화면에 촬영한 적
+                            없는 정체불명의 형체가 포착된다. 오늘 안에 반드시 재촬영을 끝내야 하는 상황 속에 살목지로
+                            향한 PD ‘수인’(김혜윤)과 촬영팀. 촬영이 시작되자 행방이 묘연했던 선배 ‘교식’(김준한)이
+                            등장하고, 설명되지 않는 일들이 연달아 벌어지며 촬영팀은 점점 아비규환에 빠진다. 휘몰아치는
+                            공포 속 ‘기태’(이종원)는 ‘수인’을 향해 내달리지만 빠져나오려 할수록 이들은 점점 더 깊은
+                            곳으로 끌려 들어가게 되는데… 거긴, 절대 살아서는 못 나와
+                          </div>
+                          <div class="score"><span>예매율</span><strong>3.8%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>살목지</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster28.jpg" alt="포스터4" />
+                        </figure>
+                        <div class="rank"><strong>4</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.08<br />흔적도, 증거도 없다! 101번 국도를 따라 흔적도 없이 사라지는 보석들.
+                            전설적인 절도범 ‘데이비스’(크리스 헴스워스)는 자신만의 규칙 아래 완벽한 범죄를 설계한다.
+                            모두가 혼란에 빠진 사이, 원칙과 집념의 형사 ‘루’(마크 러팔로)만이 범인의 실체를 포착하며
+                            포위망을 좁혀간다. 거대한 보험금을 노린 ‘데이비스’는 보험중개인 ‘샤론’(할리 베리)에게 위험한
+                            거래를 제안하고 완벽했던 계획과 정교한 수사는 예상치 못한 국면으로 치닫는데… 완벽이 무너지고
+                            원칙이 충돌하는 순간, 두 남자의 숨 막히는 추격이 시작된다!
+                          </div>
+                          <div class="score"><span>예매율</span><strong>1.1%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>크라임 101</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster29.jpg" alt="포스터5" />
+                        </figure>
+                        <div class="rank"><strong>5</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.08<br />세계 최고 부호 마담 D.의 피살사건! 범인은 전설적인 호텔 지배인이자
+                            그녀의 연인 구스타브?! 1927년 세계대전이 한창이던 어느 날, 세계 최고 부호 ‘마담 D.(틸다
+                            스윈튼)’가 ‘그랜드 부다페스트 호텔’에 다녀간 지 얼마 지나지 않아 의문의 살인을 당한다.
+                            그녀는 유언을 통해 가문 대대로 내려오던 명화 ‘사과를 든 소년’을 전설적인 호텔 지배인이자
+                            연인 ‘구스타브(랄프 파인즈)’ 앞으로 남긴다. 마담 D.의 유산을 노리고 있던 그의 아들
+                            ‘드미트리(애드리언 브로디)’는 구스타브를 졸지에 유력한 용의자로 지목하게 되고, 구스타브는
+                            충실한 호텔 로비보이 ‘제로(토리 레볼로리)’와 함께 누명을 벗기기 위한 기상천외한 모험을
+                            시작한다. 한편, 드미트리는 그녀의 유품과 함께 ‘그랜드 부다페스트 호텔’까지 차지하기 위해
+                            무자비한 킬러 ‘조플링(윌렘 대포)’를 고용하기에 이르는데… 기상천외하고 미스터리한 사건의
+                            세계! 전세계가 경험할 황홀한 모험에 초대합니다!
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0.0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon a15 ir_pm">15세관람가</span
+                          ><strong>그랜드 부다페스트 호텔 [디즈니시네마]</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster30.jpg" alt="포스터6" />
+                        </figure>
+                        <div class="rank"><strong>6</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.11<br />BTS가 약 4년 만에 대규모 월드 투어로 전 세계 무대에 돌아옵니다. 전
+                            세계 34개 도시에서 총 82회 공연이 예정된 이번 투어는 대한민국의 고양시와 일본 도쿄에서의
+                            기념비적인 공연으로 시작되며, K-pop 아티스트 최다 투어 일정 기록을 새롭게 세우게 됩니다.
+                            메가박스에서 라이브로 상영되는 두 편의 라이브 콘서트를 경험할 수 있는 기회를 놓치지 마세요.
+                            이번 투어는 BTS의 다섯 번째 정규 앨범 ‘아리랑’을 중심으로 진행되며, 솔직한 성찰과 그리움,
+                            깊은 사랑과 같은 보편적 감정을 통해 그룹의 정체성을 담아낸 음악으로 구성됩니다. 360도
+                            인더라운드(360-degree in-the-round) 스테이지 디자인으로 구현되는 이번 공연은 관객을 공연의
+                            중심에 두는 몰입형 경험을 제공합니다. 메가박스에서 BTS의 상징적인 컴백 순간을 함께
+                            체험하세요. 고양시 공연은 4월 11일, 도쿄 공연은 4월 18일 상영됩니다.
+                          </div>
+                          <div class="score"><span>예매율</span><strong>5.7%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon a12 ir_pm">12세관람가</span
+                          ><strong>BTS WORLD TOUR ARIRANG LIVE VIEWING</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster31.jpg" alt="포스터7" />
+                        </figure>
+                        <div class="rank"><strong>7</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.15<br />봄철 고교 배구대회 1회전과 2회전에서 우승 후보를 차례로 꺾은
+                            카라스노 고등학교는 마침내 3회전에서 인연의 라이벌 네코마 고등학교와 맞붙게 된다. 공식
+                            경기에서 처음으로 대결하는 두 고등학교, 통칭 까마귀 VS 고양이 ‘쓰레기장의 결전’. 약속의
+                            땅에서 ‘한 번 더’가 없는 싸움이 드디어 시작된다!
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0.0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3>
+                          <span class="icon all ir_pm">전체관람가</span><strong>극장판 하이큐!! 쓰레기장의 결전</strong>
+                        </h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="poster">
+                        <figure>
+                          <img src="assets/img/poster32.jpg" alt="포스터8" />
+                        </figure>
+                        <div class="rank"><strong>8</strong></div>
+                        <div class="mx">
+                          <span class="icon m ir_pm">mx</span>
+                          <span class="icon b ir_pm">Boutique</span>
+                        </div>
+                        <div class="poster_overlay">
+                          <div class="summary">
+                            개봉일 : 2026.04.15<br />동네 사람들만 아는 소문난 양조장 집 딸이자 막걸리를 사랑하는 열여덟
+                            소녀 ‘다슬’이 어느 날 막걸리의 맛이 변한 걸 느끼고 막걸리의 주재료인 사라진 누룩을 찾아
+                            나서며 벌어지는 특별한 이야기
+                          </div>
+                          <div class="score"><span>예매율</span><strong>0.0%</strong></div>
+                        </div>
+                      </div>
+                      <div class="infor">
+                        <h3><span class="icon a15 ir_pm">15세관람가</span><strong>누룩</strong></h3>
+                        <div class="infor_btn">
+                          <a href="#">특전보기</a>
+                          <a href="#">예매하기</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="swiper-pagination"></div> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- //movie -->
+
+    <section id="event">
+      <div class="container">
+        <div class="row">
+          <div class="event">
+            <h2 class="event_title"><span class="ir_so">새로운 </span>이벤트</h2>
+            <div class="evnet_contents">
+              <div class="e_left">
+                <ul class="e_l_box1">
+                  <li>
+                    <a href="#"><img src="assets/img/event01.jpg" alt="이벤트1" /></a>
+                  </li>
+                </ul>
+                <ul class="e_l_box2">
+                  <li>
+                    <a href="#"><img src="assets/img/event06.jpg" alt="이벤트2" /></a>
+                  </li>
+                  <li>
+                    <a href="#"><img src="assets/img/event07.jpg" alt="이벤트3" /></a>
+                  </li>
+                </ul>
+              </div>
+              <div class="e_right">
+                <ul>
+                  <li>
+                    <a href="#"><img src="assets/img/event04.jpg" alt="이벤트4" /></a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- //event -->
+
+    <section id="opening">
+      <div class="container">
+        <div class="row">
+          <div class="opening">
+            <h2><span class="icon grand ir_pm">Grand Opening</span></h2>
+            <strong class="date">2026.03~2026.05</strong>
+            <p class="desc">LIFE THEATER로 새롭게 시작하는 메가박스를 만나보세요!</p>
+            <div class="open_box">
+              <div class="open_box_cont">
+                <h3>리뉴얼 오픈</h3>
+                <p><em>서울</em><strong>목동 현대백화점</strong>3월25일</p>
+              </div>
+              <div class="open_box_cont">
+                <h3>리뉴얼 오픈</h3>
+                <p><em>서울</em><strong>천호 현대백화점</strong>4월25일</p>
+              </div>
+              <div class="open_box_cont">
+                <h3>리뉴얼 오픈</h3>
+                <p><em>경기</em><strong>판교 현대백화점</strong>5월25일</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- //opening -->
+
+    <section id="new">
+      <div class="container">
+        <div class="row">
+          <div class="new">
+            <h2 class="event_title">새로운 영화</h2>
+            <div class="new_inner">
+              <div class="new_left">
+                <div class="play" id="showTrailer" data-youtube="-T4aI_k5_3Y">
+                  <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="60" cy="60" r="60" fill="white" fill-opacity="0.46" />
+                    <path
+                      d="M79 56.0359C81.6667 57.5755 81.6667 61.4245 79 62.9641L52.75 78.1195C50.0833 79.6591 46.75 77.7346 46.75 74.6554L46.75 44.3446C46.75 41.2654 50.0833 39.3409 52.75 40.8805L79 56.0359Z"
+                      fill="white"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="new_right">
+                <div class="new_title">어벤져스: 둠스데이</div>
+                <div class="release">2026년 12월 18일</div>
+                <div class="star">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star-half-stroke"></i></span>
+                  <span><i class="fa-regular fa-star"></i></span>
+                  <strong>7.5/10</strong>
+                </div>
+                <ul class="new_summary">
+                  <li class="genre"><span class="ns_bar">액션</span><span>미국, 오스트레일리아</span></li>
+                  <li class="age"><span class="ns_bar">142분</span><span>12세 이상 관람가</span></li>
+                  <li class="desc">
+                    2022년, 2023년 MCU 영화의 질적 저하 사태와 더불어 원래 최종 보스로 예정되었던 정복자 캉의 평가가
+                    추락하고 영화 외적으로도 배우 조너선 메이저스가 논란을 일으키면서, MCU는 2024년부터 작품의 공개 텀을
+                    늘림과 동시에 멀티버스 사가 전체의 메인 빌런을 닥터 둠으로 교체하는 강수를 두었다. 따라서 페이즈 6는
+                    개별 영화들로 하여금 닥터 둠을 위한 빌드업을 구축함과 동시에, 멀티버스 사가를 마무리할 〈어벤져스:
+                    둠스데이〉와 〈어벤져스: 시크릿 워즈〉2부작으로 그 빌드업을 폭발시키는 구조를 형성하게 된다. 메인
+                    빌런이 닥터 둠으로 변경된 것이 2023년 12월이고 페이즈 5까지는 이 시점에서 어느 정도 제작이 진행된
+                    작품들이 개봉했기 때문에, 실질적으로 닥터 둠의 빌드업을 고려한 작품은 페이즈 6의 〈판타스틱 4:
+                    새로운 시작〉과 〈스파이더맨: 브랜드 뉴 데이〉 단 두 편뿐이다. 페이즈 1의 〈어벤져스〉부터 빌드업을
+                    쌓아 온 타노스와 비교하면 많이 늦은 것을 고려해서인지 영화 외적으로 담당 배우를 MCU의 개국공신
+                    로버트 다우니 주니어로 캐스팅하면서 화제성을 폭발시키는 구조를 취했다. 더불어 멀티버스 사가 이후의
+                    스토리가 뮤턴트 사가로 예고된 만큼 엑스맨 캐릭터들의 빌드업도 〈어벤져스: 둠스데이〉에 원조
+                    엑스맨들이 출연하면서 겸하게 된다. 여기에 〈어벤져스: 시크릿 워즈〉 이후로 MCU가 소프트 리부트된다는
+                    루머가 사실이라면 리부트되는 세계관에 맞춰 일부 캐릭터들의 서사도 정리할 필요가 있다. 두 편의
+                    어벤져스 영화에 정말 많은 핵심 요소들이 달려 있는 셈. 개봉 예정 영화가 4편밖에 없어 역대 MCU 페이즈
+                    중 가장 적은 수의 영화가 개봉하는 페이즈가 될 예정인데, 이는 전술한 것처럼 작품의 질을 위해 공개
+                    텀을 늘림과 함께 일부 프로젝트를 취소하며 원래 예정되었던 영화보다 많이 줄어들었기 때문이다. 페이즈
+                    6의 최종장인 〈어벤져스: 시크릿 워즈〉에서 코믹스 사건 중 하나인 《시크릿 워즈》를 다룰 것으로
+                    보인다.
+                  </li>
+                </ul>
+                <div class="select">
+                  <div class="s1">
+                    <label for="ticketing" class="ir_so">날짜</label>
+                    <input type="text" id="ticketing" name="ticketing" value="2026년 12월 18일" class="ul_select" />
+                  </div>
+                  <div class="s2">
+                    <label for="tickettime" class="ir_so">tlrks</label>
+                    <select type="select" id="tickettime" name="tickettime" class="ul_select">
+                      <option value="오전 0:00">오전 0:00</option>
+                      <option value="오전 1:00">오전 1:00</option>
+                      <option value="오전 2:00">오전 2:00</option>
+                      <option value="오전 3:00">오전 3:00</option>
+                      <option value="오전 4:00">오전 4:00</option>
+                      <option value="오전 5:00">오전 5:00</option>
+                      <option value="오전 6:00">오전 6:00</option>
+                      <option value="오전 7:00">오전 7:00</option>
+                      <option value="오전 8:00">오전 8:00</option>
+                      <option value="오전 9:00">오전 9:00</option>
+                      <option value="오전 10:00">오전 10:00</option>
+                      <option value="오전 11:00">오전 11:00</option>
+                      <option value="오후 12:00">오후 12:00</option>
+                      <option value="오후 1:00">오후 1:00</option>
+                      <option value="오후 2:00">오후 2:00</option>
+                      <option value="오후 3:00">오후 3:00</option>
+                      <option value="오후 4:00">오후 4:00</option>
+                      <option value="오후 5:00">오후 5:00</option>
+                      <option value="오후 6:00">오후 6:00</option>
+                      <option value="오후 7:00">오후 7:00</option>
+                      <option value="오후 8:00">오후 8:00</option>
+                      <option value="오후 9:00">오후 9:00</option>
+                      <option value="오후 10:00">오후 10:00</option>
+                      <option value="오후 11:00">오후 11:00</option>
+                    </select>
+                  </div>
+                  <div class="s3">
+                    <label for="ticketadress" class="ir_so">관람 전 기대평을 작성 해주세요.</label>
+                    <input
+                      type="text"
+                      id="ticketadress"
+                      name="ticketadress"
+                      placeholder="관람 전 기대평을 작성 해주세요."
+                      class="ul_select"
+                    />
+                  </div>
+                </div>
+                <div class="btn">
+                  <a href="#">좌석확인</a>
+                  <a href="#">예매하기</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- //new -->
+
+    <aside id="blackout" class="overlay is-hidden" role="complementary" aria-hidden="true">
+      <div id="trailerModal" class="modal">
+        <div id="trailer"></div>
+      </div>
+      <button id="hideTrailer" class="modal_close" type="button">닫기</button>
+    </aside>
+    <!-- //new_play_showTrailer -->
+
+    <section id="help">
+      <div class="container">
+        <div class="row">
+          <div class="help">
+            <article class="help_box1">
+              <h3>공지사항</h3>
+              <div class="notice">
+                <ul>
+                  <li class="active">
+                    <a href="#">전체공지</a>
+                    <ul>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">전체</strong><em>2026.03.25</em></dt>
+                          <dd>
+                            <a href="#"
+                              >[전체] 내부 시스템 점검 안내 : 점검간 서비스가 단절될 예정이오니 이용에 참고
+                              부탁드립니다.</a
+                            >
+                          </dd>
+                        </dl>
+                      </li>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">전체</strong><em>2026.02.25</em></dt>
+                          <dd>
+                            <a href="#">[전체] 위치기반서비스 이용약관 변경 안내</a>
+                          </dd>
+                        </dl>
+                      </li>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">전체</strong><em>2026.01.25</em></dt>
+                          <dd>
+                            <a href="#">[전체] 개인정보처리방침 변경 안내</a>
+                          </dd>
+                        </dl>
+                      </li>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">전체</strong><em>2025.12.25</em></dt>
+                          <dd>
+                            <a href="#">[전체] 26년도 특전 가이드 안내</a>
+                          </dd>
+                        </dl>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="#">영화관공지</a>
+                    <ul>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">하남</strong><em>2026.03.25</em></dt>
+                          <dd>
+                            <a href="#">[넘버원] 시사회 진행에 따른 고객 안내</a>
+                          </dd>
+                        </dl>
+                      </li>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">강남</strong><em>2026.03.25</em></dt>
+                          <dd>
+                            <a href="#">[왕과 사는 남자] 시사회 진행에 따른 고객 안내</a>
+                          </dd>
+                        </dl>
+                      </li>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">송파</strong><em>2026.03.25</em></dt>
+                          <dd>
+                            <a href="#">[휴민트] 시사회 진행에 따른 고객 안내</a>
+                          </dd>
+                        </dl>
+                      </li>
+                      <li>
+                        <dl>
+                          <dt><strong class="list_bar">강동</strong><em>2026.03.25</em></dt>
+                          <dd>
+                            <a href="#"
+                              >[왕과 사는 남자] 특전 수령 대기장소 안내 : 증정하는 특전에 한하여 당일 오전에 별도의 대기
+                              공간에서 대기표를 배부할 예정</a
+                            >
+                          </dd>
+                        </dl>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="help_box2">
+              <h3>메가박스 할인카드</h3>
+              <div class="card">
+                <ul>
+                  <li>
+                    <a href="#">
+                      <span class="card_img">
+                        <img src="assets/img/card01.png" alt="카드1" />
+                      </span>
+                      <span class="card_desc">
+                        <strong>삼성카드 taptap O</strong>
+                        <em>영화 연 최대 6만원 할인 및 최대 1.7% 캐시백</em>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <span class="card_img">
+                        <img src="assets/img/card02.png" alt="카드2" />
+                      </span>
+                      <span class="card_desc">
+                        <strong>신한카드 Discount Plan+</strong>
+                        <em>영화 예매 5천원 결제일 할인</em>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <span class="card_img">
+                        <img src="assets/img/card03.png" alt="카드3" />
+                      </span>
+                      <span class="card_desc">
+                        <strong>KB국민 My WE:SH 카드</strong>
+                        <em>CGV등 영화관 최대 40% 할인 및 1% 포인트 적립</em>
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="help_box3">
+              <h3>고객센터</h3>
+              <div class="service">
+                <ul>
+                  <li>
+                    <a href="#">
+                      <span class="img_svg">
+                        <img src="assets/img/comment_duotone_line.svg" alt="서비스아이콘1" />
+                      </span>
+                      <strong>1:1문의</strong>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <span class="img_svg">
+                        <img src="assets/img/Group_duotone_line.svg" alt="서비스아이콘2" />
+                      </span>
+                      <strong>단체관람/대관문의</strong>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <span class="img_svg">
+                        <img src="assets/img/Paper_duotone_line.svg" alt="서비스아이콘3" />
+                      </span>
+                      <strong>자주 묻는 질문</strong>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <span class="img_svg">
+                        <img src="assets/img/Phone.svg" alt="서비스아이콘4" />
+                      </span>
+                      <strong>분실물 문의/접수</strong>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- //help -->
+
+    <footer id="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer">
+            <div class="footer_left">
+              <h2><img src="assets/img/logo_footer.png" alt="푸터로고" /></h2>
+              <ul>
+                <li><a href="#">회사정보</a></li>
+                <li><a href="#">채용정보</a></li>
+                <li><a href="#">제휴/광고/부대사업/문의</a></li>
+                <li><a href="#">이용약관</a></li>
+                <li><a href="#">개인정보처리방법</a></li>
+                <li><a href="#">고객센터</a></li>
+                <li><a href="#">윤리경영</a></li>
+              </ul>
+              <address>
+                <p>
+                  서울특별시 강남구 도산대로 156, 2층 메가박스중앙(주) (논현동,중앙엠앤비사옥)<br />
+                  <span class="address_bar">대표자명 김진선</span>
+                  개인정보보호 책임자 경영지원실 실장 박영진<br />
+                  <span class="address_bar">사업자등록번호 211-86-59478</span>
+                  통신판매업신고번호 제 833호
+                </p>
+                <p>Copyright 2014 by MegaboxJoongAng Inc. All right reserved</p>
+              </address>
+            </div>
+            <div class="footer_right">
+              <ul>
+                <li class="icon s1">
+                  <a href="#"><span class="ir_pm">유투브</span></a>
+                </li>
+                <li class="icon s2">
+                  <a href="#"><span class="ir_pm">트위터</span></a>
+                </li>
+                <li class="icon s3">
+                  <a href="#"><span class="ir_pm">페이스북</span></a>
+                </li>
+                <li class="icon s4">
+                  <a href="#"><span class="ir_pm">깃허브</span></a>
+                </li>
+                <li class="icon s5">
+                  <a href="#"><span class="ir_pm">인스타그램</span></a>
+                </li>
+                <li class="icon s6">
+                  <a href="#"><span class="ir_pm">메세지</span></a>
+                </li>
+              </ul>
+              <div class="tel">
+                <a href="#">ARS <em>1544-0070</em></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- //footer -->
+
+    <!-- javascript -->
+    <!-- JS : new_play_showTrailer -->
+    <script src="assets/javascript/new_play_showTrailer.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+      //스크롤 효과
+      window.addEventListener("scroll", () => {
+        let scrollTop2 = window.scrollY;
+        // console.log(scrollY);
+
+        if (scrollTop2 > 0) {
+          document.querySelector("#header").classList.add("active");
+        } else {
+          document.querySelector("#header").classList.remove("active");
+        }
+      });
+    </script>
+    <!-- //header -->
+
+    <script>
+      //클릭 효과 - 나타나기
+      const ham = document.querySelector(".ham");
+      const hamI = document.querySelector(".ham i");
+      const mNavMenu = document.querySelector("#mNav ul");
+
+      ham.addEventListener("click", (e) => {
+        e.preventDefault();
+        mNavMenu.classList.toggle("active");
+      });
+    </script>
+    <!-- //mobile menu -->
+
+    <script>
+      var swiper = new Swiper(".hero", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          // type: "progressbar",
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+    <!-- Initialize Swiper -->
+    <!-- //banner Swiper -->
+
+    <script>
+      var swiper = new Swiper(".slider2", {
+        slidesPerView: 1.5,
+        spaceBetween: 15,
+        // autoHeight: true,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        keyboard: {
+          enabled: true,
+          onlyInViewport: false,
+        },
+        // mousewheel:{
+        //   invert: true,
+        // },
+        // loop: true,
+        // pagination: {
+        //   el: ".swiper-pagination",
+        //   clickable: true,
+        // },
+        breakpoints: {
+          640: {
+            slidesPerView: 2,
+            spaceBetween: 15,
+          },
+          768: {
+            slidesPerView: 3,
+            spaceBetween: 20,
+          },
+          960: {
+            slidesPerView: 4,
+            spaceBetween: 30,
+          },
+        },
+      });
+
+      // 영화 chart menu
+      const movBtn = document.querySelectorAll(".movie_title ul li");
+      const movCont = document.querySelectorAll(".movie_chart > div");
+
+      // 모든 영화 chart 를 숨기고, chart_cont1만 보이기(기본화면)
+      movCont.forEach((cont) => {
+        cont.style.display = "none";
+      });
+      movCont[0].style.display = "block";
+      // 초기화 값
+
+      movBtn.forEach((menu, index) => {
+        // console.log(menu);
+        // console.log(index);
+        menu.addEventListener("click", (event) => {
+          event.preventDefault();
+          // a[href=#]의 # 기능 초기화
+
+          movBtn.forEach((item) => {
+            item.classList.remove("active");
+          });
+          // 모든 버튼에서 active 반응 제거
+          menu.classList.add("active");
+          // 클릭한 버튼만 active 반응 추가
+
+          movCont.forEach((cont) => {
+            cont.style.display = "none";
+          });
+          // 모든 chart 숨기기
+          movCont[index].style.display = "block";
+          // 클릭되면 연결된 div 반응 해라
+        });
+      });
+    </script>
+    <!-- Initialize Swiper -->
+    <!-- //movie Swiper -->
+
+    <script>
+      //스크롤 효과 - 위로 올라와서 나타나기
+      window.addEventListener("scroll", () => {
+        let scrollTop = window.scrollY + window.innerHeight / 2;
+        // console.log(scrollY);
+
+        // let event = document.querySelectorAll("section").forEach~~;
+        let event = document.querySelector("#event");
+        let eventTop = event.offsetTop;
+        // console.log(eventTop);
+
+        if (scrollTop > eventTop) {
+          document.querySelector(".e_left").classList.add("active");
+          document.querySelector(".e_right").classList.add("active");
+        } else {
+          document.querySelector(".e_left").classList.remove("active");
+          document.querySelector(".e_right").classList.remove("active");
+        }
+      });
+    </script>
+    <!-- //event -->
+
+    <script>
+      //스크롤 효과 - 하나씩 나타나기
+      // 스크롤탑 값 초기화
+      // let lastScrollTop = 0;
+
+      // 스크롤 효과
+      window.addEventListener("scroll", () => {
+        let scrollTop3 = window.scrollY + window.innerHeight / 1.2;
+        // let scrollTop2 = window.scrollY;
+
+        let opening = document.querySelector("#opening");
+        let openingTop = opening.offsetTop;
+        // console.log(openingTop);
+
+        let openBoxCont = document.querySelectorAll(".open_box_cont");
+
+        if (scrollTop3 > openingTop) {
+          openBoxCont.forEach((div) => {
+            div.classList.add("bounce");
+          });
+        } else {
+          openBoxCont.forEach((div) => {
+            div.classList.remove("bounce");
+          });
+        }
+      });
+    </script>
+    <!-- //opening -->
+
+    <script>
+      //탭메뉴
+      const tabList = document.querySelectorAll(".notice > ul > li > a");
+      const tabContents = document.querySelectorAll(".notice > ul > li > ul");
+      // console.log(tabList);
+      // console.log(tabContents);
+
+      //전부 숨기고 active만 보이기
+      tabContents.forEach((ul) => {
+        ul.style.display = "none";
+      });
+      document.querySelector(".notice > ul > li.active > ul").style.display = "block";
+
+      tabList.forEach((a) => {
+        a.addEventListener("click", (e) => {
+          e.preventDefault();
+
+          //모든 컨텐츠 active를 제거하고 전체 숨기기
+          tabList.forEach((item) => {
+            item.parentElement.classList.remove("active");
+            item.nextElementSibling.style.display = "none";
+          });
+
+          //클릭한 것만 active를 보이기
+          a.parentElement.classList.add("active");
+          a.nextElementSibling.style.display = "block";
+        });
+      });
+    </script>
+    <!-- //notice -->
+  </body>
+</html>
